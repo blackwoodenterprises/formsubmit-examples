@@ -1,0 +1,50 @@
+<form action="https://formsubmit.app/f/YOUR_FORM_ID" method="POST" class="fs-form">
+  <div class="fs-field">
+    <label for="fs-name" class="fs-label">Name</label>
+    <input id="fs-name" type="text" name="name" class="fs-input">
+  </div>
+  <div class="fs-field">
+    <label for="fs-email" class="fs-label">Email</label>
+    <input id="fs-email" type="email" name="email" class="fs-input">
+  </div>
+  <fieldset class="fs-field">
+    <legend class="fs-label">How would you rate your experience?</legend>
+    <label class="fs-choice">
+      <input type="radio" name="rating" value="Excellent" required> Excellent
+    </label>
+    <label class="fs-choice">
+      <input type="radio" name="rating" value="Good" required> Good
+    </label>
+    <label class="fs-choice">
+      <input type="radio" name="rating" value="Okay" required> Okay
+    </label>
+    <label class="fs-choice">
+      <input type="radio" name="rating" value="Poor" required> Poor
+    </label>
+  </fieldset>
+  <div class="fs-field">
+    <label for="fs-liked" class="fs-label">What did you like most?</label>
+    <textarea id="fs-liked" name="liked" rows="5" class="fs-input"></textarea>
+  </div>
+  <div class="fs-field">
+    <label for="fs-improve" class="fs-label">What could we improve?</label>
+    <textarea id="fs-improve" name="improve" rows="5" class="fs-input"></textarea>
+  </div>
+  <!-- Honeypot: leave this hidden field empty to catch bots -->
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+  <!-- Optional: where to send people after submitting -->
+  <!-- <input type="hidden" name="_redirect" value="https://yoursite.com/thanks"> -->
+  <button type="submit" class="fs-button">Send</button>
+</form>
+
+<style>
+  .fs-form { max-width: 32rem; margin: 0 auto; display: grid; gap: 1.1rem; font-family: system-ui, sans-serif; }
+  .fs-field { display: grid; gap: 0.35rem; border: 0; padding: 0; margin: 0; }
+  .fs-label { font-size: 0.875rem; font-weight: 600; color: #18181b; }
+  .fs-input { width: 100%; box-sizing: border-box; border: 1px solid #d4d4d8; border-radius: 0.5rem; padding: 0.6rem 0.75rem; font: inherit; font-size: 0.9rem; }
+  .fs-input:focus { outline: 2px solid #6366f155; border-color: #6366f1; }
+  .fs-choice { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; }
+  .fs-help { font-size: 0.75rem; color: #71717a; margin: 0; }
+  .fs-button { background: #18181b; color: #fff; border: 0; border-radius: 0.5rem; padding: 0.7rem 1rem; font-weight: 600; cursor: pointer; }
+  .fs-button:hover { background: #27272a; }
+</style>

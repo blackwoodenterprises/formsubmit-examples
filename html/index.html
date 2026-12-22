@@ -1,0 +1,19 @@
+<form action="https://formsubmit.app/f/YOUR_FORM_ID" method="POST">
+  <div>
+    <label for="fs-name">Name</label>
+    <input id="fs-name" type="text" name="name" placeholder="Jane Doe" required>
+  </div>
+  <div>
+    <label for="fs-email">Email</label>
+    <input id="fs-email" type="email" name="email" placeholder="jane@example.com" required>
+  </div>
+  <div>
+    <label for="fs-message">Message</label>
+    <textarea id="fs-message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+  </div>
+  <!-- Honeypot: leave this hidden field empty to catch bots -->
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+  <!-- Optional: where to send people after submitting -->
+  <!-- <input type="hidden" name="_redirect" value="https://yoursite.com/thanks"> -->
+  <button type="submit">Send</button>
+</form>

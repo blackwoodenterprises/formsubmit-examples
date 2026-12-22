@@ -1,0 +1,60 @@
+<form action="https://formsubmit.app/f/YOUR_FORM_ID" method="POST" enctype="multipart/form-data" class="fs-form">
+  <div class="fs-field">
+    <label for="fs-email" class="fs-label">Email</label>
+    <input id="fs-email" type="email" name="email" required class="fs-input">
+  </div>
+  <div class="fs-field">
+    <label for="fs-subject" class="fs-label">Subject</label>
+    <input id="fs-subject" type="text" name="subject" required class="fs-input">
+  </div>
+  <div class="fs-field">
+    <label for="fs-category" class="fs-label">Category</label>
+    <select id="fs-category" name="category" class="fs-input">
+      <option value="">Select…</option>
+      <option>Billing</option>
+      <option>Technical issue</option>
+      <option>Account</option>
+      <option>Feature request</option>
+    </select>
+  </div>
+  <fieldset class="fs-field">
+    <legend class="fs-label">Priority</legend>
+    <label class="fs-choice">
+      <input type="radio" name="priority" value="Low"> Low
+    </label>
+    <label class="fs-choice">
+      <input type="radio" name="priority" value="Normal"> Normal
+    </label>
+    <label class="fs-choice">
+      <input type="radio" name="priority" value="High"> High
+    </label>
+    <label class="fs-choice">
+      <input type="radio" name="priority" value="Urgent"> Urgent
+    </label>
+  </fieldset>
+  <div class="fs-field">
+    <label for="fs-description" class="fs-label">Describe the issue</label>
+    <textarea id="fs-description" name="description" rows="5" required class="fs-input"></textarea>
+  </div>
+  <div class="fs-field">
+    <label for="fs-screenshot" class="fs-label">Screenshot</label>
+    <input id="fs-screenshot" type="file" name="screenshot" accept="image/*" class="fs-input">
+  </div>
+  <!-- Honeypot: leave this hidden field empty to catch bots -->
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none">
+  <!-- Optional: where to send people after submitting -->
+  <!-- <input type="hidden" name="_redirect" value="https://yoursite.com/thanks"> -->
+  <button type="submit" class="fs-button">Send</button>
+</form>
+
+<style>
+  .fs-form { max-width: 32rem; margin: 0 auto; display: grid; gap: 1.1rem; font-family: system-ui, sans-serif; }
+  .fs-field { display: grid; gap: 0.35rem; border: 0; padding: 0; margin: 0; }
+  .fs-label { font-size: 0.875rem; font-weight: 600; color: #18181b; }
+  .fs-input { width: 100%; box-sizing: border-box; border: 1px solid #d4d4d8; border-radius: 0.5rem; padding: 0.6rem 0.75rem; font: inherit; font-size: 0.9rem; }
+  .fs-input:focus { outline: 2px solid #6366f155; border-color: #6366f1; }
+  .fs-choice { display: flex; align-items: center; gap: 0.5rem; font-size: 0.9rem; }
+  .fs-help { font-size: 0.75rem; color: #71717a; margin: 0; }
+  .fs-button { background: #18181b; color: #fff; border: 0; border-radius: 0.5rem; padding: 0.7rem 1rem; font-weight: 600; cursor: pointer; }
+  .fs-button:hover { background: #27272a; }
+</style>
