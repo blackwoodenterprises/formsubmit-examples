@@ -39,6 +39,13 @@ The smallest possible version:
 | [Webflow](webflow/) | [`webflow/embed.html`](webflow/embed.html) | [Guide](https://formsubmit.app/guides/webflow-form-backend) |
 | [Framer](framer/) | [`framer/ContactForm.tsx`](framer/ContactForm.tsx) | [Guide](https://formsubmit.app/guides/framer-form-backend) |
 
+## Starter templates
+
+Complete sites you can deploy in one click, with the contact form already wired up:
+
+- [astro-formsubmit-starter](https://github.com/blackwoodenterprises/astro-formsubmit-starter): static Astro landing page
+- [nextjs-formsubmit-starter](https://github.com/blackwoodenterprises/nextjs-formsubmit-starter): Next.js with `output: "export"`
+
 ## More
 
 - [`templates/`](templates/): newsletter, waitlist, quote, RSVP, booking, job application, feedback and support forms
