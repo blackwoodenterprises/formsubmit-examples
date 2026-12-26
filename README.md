@@ -1,6 +1,6 @@
 # FormSubmit examples
 
-**Copy-paste contact forms that actually send, for every framework.** Each example posts to [FormSubmit](https://formsubmit.app), a hosted form backend: submissions are emailed to you, stored in a dashboard, spam-filtered and, on paid plans, sent to Google Sheets, Slack, Discord or a webhook. No server code, no SMTP, no API keys in the browser.
+**Copy-paste contact forms that actually send, for every framework.** Each example posts to [FormSubmit](https://formsubmit.app), a hosted form backend: submissions are emailed to you, stored in a dashboard, spam-filtered and sent to Google Sheets, Slack, Discord or a webhook. No server code, no SMTP, no API keys in the browser.
 
 Works on static hosting (GitHub Pages, Netlify, Vercel, Cloudflare Pages, S3), on AI-built sites (Lovable, Bolt, v0, Claude, ChatGPT, Cursor) and with any framework.
 
@@ -62,7 +62,7 @@ Complete sites you can deploy in one click, with the contact form already wired 
 
 ## Plans
 
-The free plan includes 1 form and 15 submissions a month with email notifications and spam protection. Paid plans start at $15/month and add integrations, webhooks, autoresponders and file uploads. See [pricing](https://formsubmit.app/pricing).
+The free plan includes 1 form and 50 submissions a month, with every integration, webhooks, file uploads and spam protection. Paid plans start at $15/month and add autoresponders and higher limits. See [pricing](https://formsubmit.app/pricing).
 
 ## Links
 

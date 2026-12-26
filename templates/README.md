@@ -9,7 +9,7 @@ Ready-to-paste HTML forms for common use cases, each with spam-protection fields
 | [`quote-request.html`](quote-request.html) | Quote and estimate requests |
 | [`rsvp-form.html`](rsvp-form.html) | Event and wedding RSVPs |
 | [`booking-request.html`](booking-request.html) | Appointment and booking requests |
-| [`job-application.html`](job-application.html) | Job applications with a CV upload (file uploads need a paid plan) |
+| [`job-application.html`](job-application.html) | Job applications with a CV upload |
 | [`feedback-form.html`](feedback-form.html) | Product and website feedback |
 | [`support-ticket.html`](support-ticket.html) | Support requests |
 

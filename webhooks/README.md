@@ -1,6 +1,6 @@
 # Webhooks
 
-Add a Webhook integration to a form (paid plans) and FormSubmit sends every new submission to your URL as signed JSON:
+Add a Webhook integration to a form and FormSubmit sends every new submission to your URL as signed JSON:
 
 ```json
 {
